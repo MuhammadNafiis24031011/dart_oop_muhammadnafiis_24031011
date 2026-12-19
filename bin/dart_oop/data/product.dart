@@ -10,4 +10,9 @@ class Product {
   void setQuantity(int quantity) {
     _quantity = quantity;
   }
+
+  @override
+  String toString() {
+    return 'Product{id: $id, name: $name, quantity: $_quantity}';
+  }
 }
